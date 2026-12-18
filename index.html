@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wanderson Silva — Copywriter &amp; Creative Strategist for DTC Brands</title>
+<meta name="description" content="Copywriter and creative strategist for DTC brands. 8 spec ad briefs across skincare, gut health, weight loss and sleep.">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wanderson Silva">
+<meta property="og:title" content="Wanderson Silva — Copywriter &amp; Creative Strategist for DTC Brands">
+<meta property="og:description" content="8 spec ad briefs across skincare, gut health, weight loss and sleep. Research, angle, hooks, script, filming and editing notes.">
+<meta property="og:url" content="https://wandersonstan-droid.github.io/">
+<meta property="og:image" content="https://wandersonstan-droid.github.io/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://wandersonstan-droid.github.io/assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000;--card:#0f0f0f;--line:#232323;--text:#fff;--muted:#9aa4b2;--accent:#F5B62A}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:10;background:rgba(0,0,0,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;letter-spacing:-.3px}
+.logo span{color:inherit}
+.links{display:flex;gap:26px;font-size:14px;color:var(--muted)}
+.links a:hover{color:var(--text)}
+.eyebrow{color:var(--accent);font-weight:700;letter-spacing:4px;font-size:13px;text-transform:uppercase;margin-bottom:14px}
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:end;min-height:560px}
+.hero .copy{padding:80px 0}
+h1{font-size:clamp(38px,5.4vw,62px);font-weight:800;line-height:1.04;letter-spacing:-1.5px}
+h1 em{font-style:normal;color:inherit}
+.lead{font-size:19px;color:#c9d1db;margin:22px 0 30px;max-width:540px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 24px;border-radius:10px;font-weight:700;font-size:15px}
+.btn.primary{background:var(--accent);color:#111}
+.btn.ghost{border:1.5px solid var(--line)}
+.btn.ghost:hover{border-color:var(--muted)}
+.photo{position:relative;align-self:end;display:flex;justify-content:center}
+.photo img{position:relative;width:100%;max-width:500px;display:block}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+.stat{padding:30px 24px;border-right:1px solid var(--line);text-align:center}
+.stat:last-child{border-right:0}
+.stat b{display:block;font-size:36px;font-weight:800;letter-spacing:-1px}
+.stat span{color:var(--muted);font-size:14px}
+section{padding:80px 0;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:800;letter-spacing:-1px;line-height:1.1;margin-bottom:14px}
+.sub{color:var(--muted);max-width:620px;margin-bottom:38px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.filters button{background:transparent;color:var(--muted);border:1.5px solid var(--line);border-radius:40px;padding:8px 16px;font:600 14px Inter,sans-serif;cursor:pointer}
+.filters button.on{background:var(--text);color:var(--bg);border-color:var(--text)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+.card .top{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--muted);margin-bottom:12px}
+.pill{color:var(--accent);font-weight:700}
+.card h3{font-size:19px;line-height:1.3;margin-bottom:10px}
+.card .hook{border-left:3px solid var(--accent);padding-left:12px;color:#c9d1db;font-size:15px;margin:14px 0}
+.card .fmt{display:flex;flex-wrap:wrap;gap:6px}
+.card .fmt span{font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:3px 8px}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.step i{font-style:normal;color:var(--accent);font-weight:800;font-size:14px}
+.step h3{font-size:17px;margin:8px 0 6px}
+.step p{color:var(--muted);font-size:14px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.about p{color:#c9d1db;margin-bottom:14px}
+.offer{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px}
+.offer ol{margin:16px 0 0 18px;color:#c9d1db}
+.offer li{margin-bottom:8px}
+.contact{text-align:center}
+.contact .btns{justify-content:center;margin-top:26px}
+footer{padding:30px 0;text-align:center;color:var(--muted);font-size:13px}
+@media(max-width:860px){
+ .links{display:none}
+ .hero .wrap{grid-template-columns:1fr;min-height:0}
+ .hero .copy{padding:56px 0 0}
+ .photo img{max-width:320px}
+ .stats{grid-template-columns:repeat(2,1fr)}
+ .stat:nth-child(2){border-right:0}
+ .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+ .grid,.about{grid-template-columns:1fr}
+ .steps{grid-template-columns:1fr}
+ section{padding:60px 0}
+}
+.lang{display:flex;gap:2px;border:1px solid var(--line);border-radius:8px;padding:2px;margin-left:22px}
+.lang button{background:transparent;border:0;color:var(--muted);font:700 12px Inter,sans-serif;padding:6px 9px;border-radius:6px;cursor:pointer}
+.lang button.on{background:var(--text);color:var(--bg)}
+.navr{display:flex;align-items:center}
+.case{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.case .box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+.case .box.wide{grid-column:1/-1}
+.case .lbl{font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.case .box p{color:#d5dbe3}
+.analogy{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:center;margin-top:6px}
+.analogy div{border:1px solid var(--line);border-radius:12px;padding:16px;text-align:center}
+.analogy b{display:block;font-size:20px}
+.analogy span{color:var(--muted);font-size:14px}
+.analogy .plus{border:0;font-size:24px;color:var(--muted);padding:0}
+.hooks{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.hooks div{border:1px solid var(--line);border-radius:12px;padding:16px}
+.hooks i{font-style:normal;font-weight:700;color:var(--accent);font-size:12px;letter-spacing:1px;text-transform:uppercase}
+.hooks i span{color:inherit;font-size:inherit}
+.hooks b{display:block;margin:10px 0 10px;font-size:16px;line-height:1.45;font-weight:600}
+.hooks span{color:var(--muted);font-size:14px}
+.meta-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.meta-row span{font-size:13px;border:1px solid var(--line);border-radius:8px;padding:5px 10px;color:#d5dbe3}
+@media(max-width:860px){.case,.hooks{grid-template-columns:1fr}.analogy{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="#">Wanderson <span>Silva</span></a>
+  <div class="navr">
+    <div class="links"><a href="#case" data-pt="Destaque">Featured</a><a href="#work" data-pt="Trabalhos">Work</a><a href="#process" data-pt="Processo">Process</a><a href="#about" data-pt="Sobre">About</a><a href="#contact" data-pt="Contato">Contact</a></div>
+    <div class="lang" id="lang"><button class="on" data-l="en">EN</button><button data-l="pt">PT</button></div>
+  </div>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div class="copy">
+    <div class="eyebrow" data-pt="Copywriter &amp; Estrategista Criativo">Copywriter &amp; Creative Strategist</div>
+    <h1 data-pt="Briefs de anúncio feitos com <em>pesquisa</em>, não com achismo.">Ad briefs built on <em>research</em>, not guesses.</h1>
+    <p class="lead" data-pt="Escrevo briefs de anúncio para marcas DTC. Cada brief começa pelos anúncios dos concorrentes, pelas avaliações dos clientes e pela página do produto, e vira um ângulo, 3 hooks, um roteiro e instruções de gravação e edição.">I write ad briefs for DTC brands. Every brief starts with competitor ads, customer reviews and the product page, then becomes an angle, 3 hooks, a script and filming and editing notes.</p>
+    <div class="btns">
+      <a class="btn primary" href="https://docs.google.com/document/d/1AFAVh_ErTs4gFtzcNu7vCsbFmvqsWtq7P2feCNGUjQI/mobilebasic" target="_blank" rel="noopener" data-pt="Ver portfólio completo">View full portfolio</a>
+      <a class="btn ghost" href="#contact" data-pt="Contato">Contact</a>
+    </div>
+  </div>
+  <div class="photo"><img src="assets/photo.png" alt="Wanderson Silva"></div>
+</div></header>
+
+<div class="wrap"><div class="stats">
+  <div class="stat"><b>8</b><span data-pt="briefs de anúncio">spec ad briefs</span></div>
+  <div class="stat"><b>4</b><span data-pt="nichos">niches</span></div>
+  <div class="stat"><b>24</b><span data-pt="hooks">hooks</span></div>
+  <div class="stat"><b>7</b><span data-pt="formatos">formats</span></div>
+</div></div>
+
+<section id="case"><div class="wrap">
+  <div class="eyebrow" data-pt="Brief em destaque">Featured brief</div>
+  <h2 data-pt="Brief 01 · Skincare · Colágeno Elavate">Brief 01 · Skincare · Elavate collagen</h2>
+  <p class="sub" data-pt="Uma dermatologista mostra o top 3 dela para a perda de firmeza depois dos 45, e explica por que só o colágeno não basta.">A dermatologist ranks her top 3 options for firmness loss after 45, and explains why collagen alone isn't enough.</p>
+  <div class="case">
+    <div class="box"><div class="lbl" data-pt="Para quem">Who it's for</div>
+      <p data-pt="Uma mulher de 45 anos que já testou cremes firmadores e colágeno comum sem um resultado que a satisfizesse. A maior preocupação dela é a perda de firmeza e as rugas ao redor dos olhos. Ela sabe que precisa de colágeno, mas não sabe que ele precisa de vitamina C para funcionar.">A 45-year-old woman who has tried firming creams and regular collagen without satisfying results. Her main concern is loss of firmness and wrinkles around the eyes. She knows she needs collagen, but not that it needs vitamin C to work.</p></div>
+    <div class="box"><div class="lbl" data-pt="O insight da pesquisa">The research insight</div>
+      <p data-pt="Nenhum dos anúncios da Elavate que analisei usava uma analogia visual clara para explicar o mecanismo. A hipótese: uma analogia simples vai prender a atenção por mais tempo.">None of the Elavate ads I reviewed used a clear visual analogy to explain the mechanism. The hypothesis: a simple analogy will hold attention longer.</p></div>
+    <div class="box wide"><div class="lbl" data-pt="O ângulo">The angle</div>
+      <div class="analogy">
+        <div><b data-pt="Colágeno">Collagen</b><span data-pt="o material de construção">the building material</span></div>
+        <div class="plus">+</div>
+        <div><b data-pt="Vitamina C">Vitamin C</b><span data-pt="o pedreiro">the builder</span></div>
+      </div></div>
+    <div class="box wide"><div class="lbl" data-pt="3 hooks para testar">3 hooks to test</div>
+      <div class="hooks">
+        <div><i>01 · <span data-pt="Credenciais + top 3">Credentials + top 3</span></i><b data-pt="“Sou dermatologista há 20 anos. Este é o meu top 3 para a pele que perdeu a firmeza depois dos 45, e o último não é um creme.”">“I've been a dermatologist for 20 years. This is my top 3 for skin that has lost its firmness after 45, and the last one isn't a cream.”</b><span data-pt="Visual: a dermatologista em pé com os produtos.">Visual: the dermatologist standing with the products.</span></div>
+        <div><i>02 · <span data-pt="O rosto cansado">The tired face</span></i><b data-pt="“Mesmo com rotina de skincare e 8 horas de sono por noite, você ainda acorda com o rosto cansado? O problema não é o sono.”">“Even with a skincare routine and 8 hours of sleep a night, you still wake up with a tired face? Sleep isn't the problem.”</b><span data-pt="Visual: close no banheiro, esticando a bochecha.">Visual: a bathroom close-up, stretching the cheek.</span></div>
+        <div><i>03 · <span data-pt="Tomando errado">Taking it wrong</span></i><b data-pt="“Se você toma colágeno há meses e não vê resultado, provavelmente está tomando do jeito errado.”">“If you've been taking collagen for months and you don't see results, you're probably taking it the wrong way.”</b><span data-pt="Visual: jogando fora um pote vazio.">Visual: throwing away an empty jar.</span></div>
+      </div></div>
+    <div class="box"><div class="lbl" data-pt="Estrutura do roteiro">Script structure</div>
+      <p data-pt="Um ranking em contagem regressiva: 3º lugar, cremes. 2º lugar, colágeno comum. 1º lugar, Elavate, com critérios claros para avaliar qualquer colágeno.">A countdown ranking: 3rd place, creams. 2nd place, regular collagen. 1st place, Elavate, with clear criteria for judging any collagen product.</p></div>
+    <div class="box"><div class="lbl" data-pt="Produção">Production</div>
+      <div class="meta-row"><span data-pt="Dermatologista real">Real dermatologist</span><span data-pt="Consultório">Office setting</span><span data-pt="~3 min">~3 min</span><span data-pt="Vertical">Vertical</span><span data-pt="Facebook">Facebook</span><span data-pt="Ritmo calmo, sem música">Calm pace, no music</span><span data-pt="B-roll da analogia">B-roll for the analogy</span></div></div>
+  </div>
+  <div class="btns" style="margin-top:26px"><a class="btn ghost" href="https://docs.google.com/document/d/1AFAVh_ErTs4gFtzcNu7vCsbFmvqsWtq7P2feCNGUjQI/mobilebasic" target="_blank" rel="noopener" data-pt="Ler o brief completo">Read the full brief</a></div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <div class="eyebrow" data-pt="Trabalhos">Work</div>
+  <h2 data-pt="8 briefs, 4 nichos">8 spec briefs, 4 niches</h2>
+  <p class="sub" data-pt="Trabalhos spec para marcas DTC reais. Cada brief traz público, nível de consciência, ângulo, 3 hooks, roteiro, CTA e instruções de produção.">Spec work for real DTC brands. Each brief covers the audience, awareness level, angle, 3 hooks, script, CTA and production notes.</p>
+  <div class="filters" id="filters">
+    <button class="on" data-f="all" data-pt="Todos 8">All 8</button>
+    <button data-f="skin" data-pt="Skincare">Skincare</button>
+    <button data-f="gut" data-pt="Saúde intestinal">Gut Health</button>
+    <button data-f="weight" data-pt="Emagrecimento">Weight Loss</button>
+    <button data-f="sleep" data-pt="Sono">Sleep</button>
+  </div>
+  <div class="grid" id="grid">
+    <div class="card" data-c="skin"><div class="top"><span class="pill" data-pt="Skincare · Elavate">Skincare · Elavate</span><span data-pt="Mulher, 45">Woman, 45</span></div>
+      <h3 data-pt="O top 3 de uma dermatologista para firmeza depois dos 45">A dermatologist's top 3 for firmness after 45</h3>
+      <div class="hook" data-pt="Colágeno como o material de construção, vitamina C como o pedreiro.">Collagen as the building material, vitamin C as the builder.</div>
+      <div class="fmt"><span data-pt="Talking head">Talking head</span><span data-pt="3 min">3 min</span><span data-pt="Facebook">Facebook</span></div></div>
+    <div class="card" data-c="skin"><div class="top"><span class="pill" data-pt="Skincare · Elavate">Skincare · Elavate</span><span data-pt="Mulher, 40, perimenopausa">Woman, 40, perimenopause</span></div>
+      <h3 data-pt="Um relato pessoal de 8 semanas sobre queda de cabelo">An 8-week personal update about hair loss</h3>
+      <div class="hook" data-pt="Abre com o ralo do chuveiro cheio de cabelo.">Opens on a shower drain full of hair.</div>
+      <div class="fmt"><span data-pt="Relato pessoal">Personal update</span><span data-pt="2 min">2 min</span><span data-pt="Facebook">Facebook</span></div></div>
+    <div class="card" data-c="gut"><div class="top"><span class="pill" data-pt="Saúde intestinal · Holior">Gut Health · Holior</span><span data-pt="Homem, 50, inchaço">Man, 50, bloating</span></div>
+      <h3 data-pt="Um gastroenterologista num podcast: o intestino como uma cidade sob ataque">A gastroenterologist on a podcast: the gut as a city under attack</h3>
+      <div class="hook" data-pt="Homens com mais de 50 que se sentem inchados podem ter um &quot;vilão&quot; no intestino.">Men over 50 who feel bloated may have a "villain" in their gut.</div>
+      <div class="fmt"><span data-pt="Podcast">Podcast</span><span data-pt="~3 min">~3 min</span><span data-pt="Facebook">Facebook</span></div></div>
+    <div class="card" data-c="gut"><div class="top"><span class="pill" data-pt="Saúde intestinal · Holior">Gut Health · Holior</span><span data-pt="Mãe de gêmeos, 40">Mom of twins, 40</span></div>
+      <h3 data-pt="Uma mãe fala com outras mães sobre falta de energia">A mom talks to other moms about low energy</h3>
+      <div class="hook" data-pt="Sem energia, mesmo com café e vitaminas.">No energy, even with coffee and vitamins.</div>
+      <div class="fmt"><span data-pt="Talking head">Talking head</span><span data-pt="1:30">1:30</span><span data-pt="Instagram">Instagram</span></div></div>
+    <div class="card" data-c="weight"><div class="top"><span class="pill" data-pt="Emagrecimento · Shred">Weight Loss · Shred</span><span data-pt="Pedreiro, 45">Construction worker, 45</span></div>
+      <h3 data-pt="Uma linha do tempo semana a semana, contada no almoço entre colegas de obra">A week-by-week timeline, told over lunch between coworkers</h3>
+      <div class="hook" data-pt="A barriga não vai embora, mesmo comendo menos.">The belly won't go away, even eating less.</div>
+      <div class="fmt"><span data-pt="Conversa UGC">UGC conversation</span><span data-pt="1:30">1:30</span><span data-pt="Facebook">Facebook</span></div></div>
+    <div class="card" data-c="weight"><div class="top"><span class="pill" data-pt="Emagrecimento · Shred">Weight Loss · Shred</span><span data-pt="Carregador de mudanças, 40, assaduras">Mover, 40, chafing</span></div>
+      <h3 data-pt="Um vlog de um dia real de trabalho, com os horários na tela">A real workday vlog with on-screen times</h3>
+      <div class="hook" data-pt="Assado antes mesmo de chegar ao trabalho.">Chafed before even getting to work.</div>
+      <div class="fmt"><span data-pt="Vlog">Vlog</span><span data-pt="2 min">2 min</span><span data-pt="Teste no YouTube">YouTube test</span></div></div>
+    <div class="card" data-c="sleep"><div class="top"><span class="pill" data-pt="Sono · SleepCo">Sleep · SleepCo</span><span data-pt="Mulheres, 60–75">Women, 60–75</span></div>
+      <h3 data-pt="Uma enfermeira aposentada, 65, conta a própria história">A retired nurse, 65, tells her own story</h3>
+      <div class="hook" data-pt="Acordando a cada 2 horas, como se um alarme tocasse.">Waking every 2 hours, like an alarm going off.</div>
+      <div class="fmt"><span data-pt="Texto longo">Long form</span><span data-pt="~600 palavras">~600 words</span><span data-pt="Facebook">Facebook</span></div></div>
+    <div class="card" data-c="sleep"><div class="top"><span class="pill" data-pt="Sono · SleepCo">Sleep · SleepCo</span><span data-pt="Homens, 40–50, mente acelerada">Men, 40–50, racing mind</span></div>
+      <h3 data-pt="Um corretor, 44, perde a hora e deixa um cliente esperando">A realtor, 44, oversleeps and keeps a client waiting</h3>
+      <div class="hook" data-pt="Telefone tocando, sol já alto.">Phone ringing, sun already up.</div>
+      <div class="fmt"><span data-pt="Musical 3D">3D musical</span><span data-pt="2 min">2 min</span><span data-pt="Facebook">Facebook</span></div></div>
+  </div>
+</div></section>
+
+<section id="process"><div class="wrap">
+  <div class="eyebrow" data-pt="Processo">Process</div>
+  <h2 data-pt="Como cada brief é feito">How every brief is built</h2>
+  <p class="sub" data-pt="Manter o que já funciona em cada nicho e testar o que poucas marcas tentam: especialistas reais, textos longos, podcasts, vlogs de trabalho, musicais em 3D.">Keep what already works in each niche, and test what few brands try: real experts, long form, podcasts, work vlogs, 3D musicals.</p>
+  <div class="steps">
+    <div class="step"><i>01</i><h3 data-pt="Pesquisa">Research</h3><p data-pt="Anúncios dos concorrentes, avaliações dos clientes e a página do produto.">Competitor ads, customer reviews and the product page.</p></div>
+    <div class="step"><i>02</i><h3 data-pt="Ângulo">Angle</h3><p data-pt="Uma ideia central para uma pessoa específica.">One core idea for one specific person.</p></div>
+    <div class="step"><i>03</i><h3 data-pt="3 hooks">3 hooks</h3><p data-pt="Aberturas escritas e visuais para testar.">Written and visual openings to test.</p></div>
+    <div class="step"><i>04</i><h3 data-pt="Roteiro">Script</h3><p data-pt="Copy completa, do hook ao CTA.">Full copy, from hook to CTA.</p></div>
+    <div class="step"><i>05</i><h3 data-pt="Instruções de produção">Production notes</h3><p data-pt="Instruções de gravação e edição.">Filming and editing instructions.</p></div>
+  </div>
+</div></section>
+
+<section id="about"><div class="wrap about">
+  <div>
+    <div class="eyebrow" data-pt="Sobre">About</div>
+    <h2 data-pt="Dedicação e persistência">Dedication and persistence</h2>
+    <p data-pt="Comecei no tráfego pago com Facebook e Google Ads, primeiro no Brasil e depois no mercado americano. Algumas campanhas fecharam no vermelho.">I started in paid traffic on Facebook and Google Ads, first in Brazil and then in the US market. Some campaigns ended in the red.</p>
+    <p data-pt="A virada foi estudar copy de topo de funil. Hoje meu foco é escrever briefs de anúncio para marcas DTC: ângulos claros, hooks fortes e roteiros que um criador consegue gravar de verdade.">The turning point was studying top-of-funnel copy. Today I focus on writing ad briefs for DTC brands: clear angles, strong hooks and scripts a creator can actually film.</p>
+  </div>
+  <div class="offer">
+    <div class="eyebrow" data-pt="Brief de teste grátis">Free test brief</div>
+    <h3 style="font-size:22px" data-pt="Teste um brief, sem compromisso">Try one brief, no commitment</h3>
+    <ol>
+      <li data-pt="Me mande o link de um produto e os anúncios que você já roda.">Send me one product link and any ads you already run.</li>
+      <li data-pt="Eu pesquiso o nicho, os concorrentes e o público.">I research the niche, competitors and audience.</li>
+      <li data-pt="Em 5 dias você recebe um brief completo: estratégia, 3 hooks, roteiro e instruções de gravação e edição.">In 5 days you get a complete brief: strategy, 3 hooks, script, filming and editing notes.</li>
+      <li data-pt="Se gostar, conversamos sobre mais anúncios.">If you like it, we talk about more ads.</li>
+    </ol>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <div class="eyebrow" data-pt="Contato">Contact</div>
+  <h2 data-pt="Vamos criar seu próximo anúncio">Let's build your next ad</h2>
+  <p class="sub" style="margin:0 auto" data-pt="Respondo em até 24 horas.">I reply within 24 hours.</p>
+  <div class="btns">
+    <a class="btn primary" href="mailto:wandersonstan@gmail.com">wandersonstan@gmail.com</a>
+    <a class="btn ghost" href="https://www.linkedin.com/in/wanderson-silva-a29452234" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn ghost" href="https://x.com/wandersopf" target="_blank" rel="noopener">X</a>
+  </div>
+</div></section>
+
+<footer data-pt="© 2026 Wanderson Silva · Copywriter &amp; Estrategista Criativo">© 2026 Wanderson Silva · Copywriter &amp; Creative Strategist</footer>
+
+<script>
+var els=document.querySelectorAll('[data-pt]');
+els.forEach(function(e){e.setAttribute('data-en',e.innerHTML)});
+function setLang(l){
+  els.forEach(function(e){e.innerHTML=e.getAttribute('data-'+l)});
+  document.documentElement.lang=(l==='pt'?'pt-BR':'en');
+  document.querySelectorAll('#lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-l')===l)});
+  try{localStorage.setItem('lang',l)}catch(e){}
+}
+document.getElementById('lang').addEventListener('click',function(e){var b=e.target.closest('button');if(b)setLang(b.getAttribute('data-l'))});
+try{var s=localStorage.getItem('lang');if(s==='pt')setLang('pt')}catch(e){}
+document.getElementById('filters').addEventListener('click',function(e){
+  var b=e.target.closest('button'); if(!b) return;
+  this.querySelectorAll('button').forEach(function(x){x.classList.remove('on')});
+  b.classList.add('on');
+  var f=b.getAttribute('data-f');
+  document.querySelectorAll('#grid .card').forEach(function(c){
+    c.style.display=(f==='all'||c.getAttribute('data-c')===f)?'':'none';
+  });
+});
+</script>
+</body>
+</html>
